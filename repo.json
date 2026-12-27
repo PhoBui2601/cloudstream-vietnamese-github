@@ -1,6 +1,6 @@
 {
-    "name": "Vietnamese Extension",
-    "description": "https://t.me/cloudstream_extension_vn",
+    "name": "Phong's Vietnamese Extension",
+    "description": "https://github.com/PhoBui2601/cloudstream-vietnamese-github",
     "manifestVersion": 1,
     "pluginLists": [
       "https://raw.githubusercontent.com/PhoBui2601/cloudstream-vietnamese-github/main/plugins.json"
