@@ -15,7 +15,7 @@
         "name": "Cross-Device Sync"
     },
     {
-        "url": "https://files.catbox.moe/qduq8i.cs3",
+        "url": "https://github.com/PhoBui2601/cloudstream-vietnamese-github/raw/refs/heads/main/AnimeVietsub.cs3",
         "status": 1,
         "version": 2,
         "name": "AnimeVietsubr",
@@ -24,14 +24,14 @@
             "buiphong2601"
         ],
         "description": "ANIMEVIETSUB CRAWLER(beta)",
-        "fileSize": 28753,
+        "fileSize": 35367,
         "repositoryUrl": "https://github.com/PhoBui2601/cloudstream-vietnamese-github",
         "tvTypes": [
             "Anime"
         ],
         "iconUrl": "https://cdn.animevietsub.zone/data/logo/logoz.png",
         "apiVersion": 1,
-        "fileHash": "sha256-00d53059cd36bb50be9b43e0c50f92d2fe23f8322d5aeff3551e3aa277fe5188"
+        "fileHash": "sha256-2b31d5e46df640ebe979e488a8260d93e5230d93f78499a36a38b5bbd77ae4db"
     },
     {
         "iconUrl": "https://www.shutterstock.com/image-vector/iptv-vector-line-icon-ip-260nw-1841427610.jpg",
