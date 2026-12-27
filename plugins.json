@@ -15,25 +15,23 @@
         "name": "Cross-Device Sync"
     },
     {
-        "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3",
+        "url": "https://github.com/PhoBui2601/cloudstream-vietnamese-github/raw/refs/heads/main/AnimeVietsub.cs3",
         "status": 1,
-        "version": 35,
-        "name": "FshareProvider",
-        "internalName": "FshareProvider",
+        "version": 1,
+        "name": "AnimeVietsubr",
+        "internalName": "AVS",
         "authors": [
-            "anhdaden"
+            "buiphong2601"
         ],
-        "description": "Download FullHD, 2K, 4K with Fshare Vip account",
-        "fileSize": 176879,
-        "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+        "description": "ANIMEVIETSUB CRAWLER(beta)",
+        "fileSize": 28753,
+        "repositoryUrl": "https://github.com/PhoBui2601/cloudstream-vietnamese-github",
         "tvTypes": [
-            "Anime",
-            "TvSeries",
-            "Movie"
+            "Anime"
         ],
-        "iconUrl": "https://play-lh.googleusercontent.com/TOTj0uMWp7cXkjXDXkcTZnPigUmpLRRiH956lHRJxStlY7ucxmtwMs_Kr2wOWYm0fSY=w240-h480-rw",
+        "iconUrl": "https://cdn.animevietsub.zone/data/logo/logoz.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2d30c914d5d105040890193a8c44f2e980b6a8ae184c76e493d507804af43f9f"
+        "fileHash": "sha256-00d53059cd36bb50be9b43e0c50f92d2fe23f8322d5aeff3551e3aa277fe5188"
     },
     {
         "iconUrl": "https://www.shutterstock.com/image-vector/iptv-vector-line-icon-ip-260nw-1841427610.jpg",
