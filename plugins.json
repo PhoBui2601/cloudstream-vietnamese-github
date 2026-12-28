@@ -17,21 +17,23 @@
     {
         "url": "https://github.com/PhoBui2601/cloudstream-vietnamese-github/raw/refs/heads/main/AnimeVietsub.cs3",
         "status": 1,
-        "version": 2,
-        "name": "AnimeVietsubr",
+        "version": 3,
+        "name": "AnimeVietsub",
         "internalName": "AVS",
         "authors": [
             "buiphong2601"
         ],
         "description": "ANIMEVIETSUB CRAWLER(beta)",
-        "fileSize": 35367,
+        "fileSize": 111835,
         "repositoryUrl": "https://github.com/PhoBui2601/cloudstream-vietnamese-github",
         "tvTypes": [
-            "Anime"
+            "Anime",
+            "AnimeMovie",
+            "OVA"
         ],
-        "iconUrl": "https://cdn.animevietsub.zone/data/logo/logoz.png",
+        "iconUrl": "https://animevietsub.zone/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-2b31d5e46df640ebe979e488a8260d93e5230d93f78499a36a38b5bbd77ae4db"
+        "fileHash": "sha256-9dcb770efe511ad73cfc41537132bb46cc37b4440080e90c42aa0895828763d2"
     },
     {
         "iconUrl": "https://www.shutterstock.com/image-vector/iptv-vector-line-icon-ip-260nw-1841427610.jpg",
